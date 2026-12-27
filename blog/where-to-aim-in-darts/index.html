@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us">
+
+  <head>
+  <link href="http://gmpg.org/xfn/11" rel="profile">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+  <!-- Enable responsiveness on mobile devices-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+
+  <title>
+    
+      Where to Aim in Darts &middot; Eric Keilty
+    
+  </title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href=/public/css/poole.css>
+  <link rel="stylesheet" href=/public/css/syntax.css>
+  <link rel="stylesheet" href=/public/css/hyde.css>
+  <link rel="stylesheet" href=/public/css/custom.css>
+  <link rel="stylesheet" href="http://fonts.googleapis.com/css?family=PT+Sans:400,400italic,700|Abril+Fatface">
+  <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.1/css/font-awesome.min.css">
+
+  <!-- Icon -->
+  <link rel="apple-touch-icon" sizes="180x180" href=/public/favicon/terminal/apple-touch-icon.png>
+  <link rel="icon" type="image/png" sizes="32x32" href=/public/favicon/terminal/favicon-32x32.png>
+  <link rel="icon" type="image/png" sizes="16x16" href=/public/favicon/terminal/favicon-16x16.png>
+  <link rel="manifest" href=/public/favicon/terminal/site.webmanifest>
+  <link rel="mask-icon" href=/public/favicon/terminal/safari-pinned-tab.svg color="#5bbad5">
+  <link rel="short icon" href=/public/favicon/terminal/favicon.ico>
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="msapplication-config" content=/public/favicon/browserconfig.xml>
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- RSS 
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml">-->
+</head>
+  <!-- Enable embedded MathJax (effectively LaTeX) support 
+    https://docs.mathjax.org/en/v2.7-latest/tex.html -->
+<script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+        jax: ["input/TeX", "input/MathML", "output/SVG", "output/CommonHTML"],
+        extensions: ["tex2jax.js", "mml2jax.js", "MathMenu.js", "MathZoom.js", "CHTML-preview.js"],
+        TeX: {
+            extensions: ["AMSmath.js", "AMSsymbols.js", "noErrors.js", "noUndefined.js", "cancel.js"],
+            Macros: {
+                b: ["{\\boldsymbol #1}",1],
+                u: ["{\\hat{\\boldsymbol #1}}",1],
+                m: ["[ \\, #1 \\, ]",1],
+                arccsc: ["\\operatorname\{arccsc\}"],
+                arcsec: ["\\operatorname\{arcsec\}"],
+                arccot: ["\\operatorname\{arccot\}"],
+                csch: ["\\operatorname\{csch\}"],
+                sech: ["\\operatorname\{sech\}"],
+                arcsinh: ["\\operatorname\{arcsinh\}"],
+                arccosh: ["\\operatorname\{arccosh\}"],
+                arctanh: ["\\operatorname\{arctanh\}"],
+                arccsch: ["\\operatorname\{arccsch\}"],
+                arcsech: ["\\operatorname\{arcsech\}"],
+                arccoth: ["\\operatorname\{arccoth\}"],
+                seq: ["{\\left \\langle #1 \\right \\rangle}",1],
+                iseq: ["{\\left \\langle #1 \\right \\rangle_{#2 = 0}^{\\infty}}",2],
+                abs: ["{\\left \\lvert #1 \\right \\rvert}",1],
+                hal: ["\\texttt{hal}"],
+                gal: ["\\texttt{gal}"],
+                sh: ["sh"],
+                st: ["st"]
+            },
+        },
+        tex2jax: {
+            inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+            displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
+            processEscapes: true,
+            processEnvironments: true
+        },
+        "HTML-CSS": { availableFonts: ["TeX"] }
+    });
+</script>
+
+<script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+<!--
+    TeX-AMS_HTML
+    TeX-AMS-MML_HTMLorMML
+    TeX-MML-AM_HTMLorMML
+-->
+
+  <body>
+    
+    <div class="sidebar">
+    <div class="container">
+      <!--
+      <img src="/assets/mandlebrot-set.jpg" class="responsive"  height="220">
+      -->
+      
+      <div class="sidebar-about">
+        <h1>Eric Keilty</h1>
+        <p class="lead">AI/ML Engineer | Aspiring Amateur Mathematician</p>
+      </div>
+    </div>
+    
+    <div class="container sidebar-sticky">
+      <ul class="sidebar-nav">
+
+        <li class="sidebar-nav-item">
+            <a href="/">Home</a>
+        </li>
+        
+        
+          <li class="sidebar-nav-item">
+            <a href="/about">About</a>
+          </li>
+        
+          <li class="sidebar-nav-item">
+            <a href="/blog">Blog</a>
+          </li>
+        
+        <li>
+          <a href="/files/Eric Keilty - Resume.pdf" target="_blank">R&eacute;sum&eacute;</a>
+        </li>
+
+        <!-- <li class="sidebar-nav-item"><a href="">Curriculum Vitae</a></li> -->
+        <!-- <li class="sidebar-nav-item">Currently v1.0.0</li> -->
+      </ul>
+      
+      <div id="social">
+        <div id="social">
+    
+  <a title="Me on Github" href="https://github.com/ekeilty17">
+    <i class="fa fa-github-square fa-2x"></i>
+    <i>&ensp;</i>
+  </a>
+
+  <a title="Me on LinkedIn" href="https://www.linkedin.com/in/ekeilty/">
+    <i class="fa fa-linkedin fa-2x"></i>
+    <i>&ensp;</i>
+  </a>
+  
+  <a title="Email me" href="mailto:epkeilty@gmail.com">
+    <i class="fa fa-envelope fa-2x"></i>
+  </a>
+  
+</div>
+      </div>
+      <p>&copy; 2026 Eric Keilty </p>
+
+    </div>
+  </div>
+
+    <div class="content container post-layout">
+
+        <div class="post">
+            <h1 class="post-title">Where to Aim in Darts</h1>
+            <!-- <span class="post-date">23 Dec 2026</span> -->
+            <time datetime="2026-12-23T00:00:00-05:00" class="post-date">23 Dec 2026</time>
+            <h2 id="introduction">Introduction</h2>
+
+<p>One of the silliest thing about darts (to me) is that the triple 20 scores more points (60) than the bullseye (50). So the top players in darts are not aiming at the bullseye, but instead at the triple 20. I am recreational at best when it comes to darts with far from perfect aim. I wondered, given a certain accuracy where is the optimal spot to aim on a dart board to maximize your expected points? The answer might surprise you.</p>
+
+<p><br /></p>
+
+<h2 id="modeling-dart-throws-and-accuracy">Modeling Dart Throws and Accuracy</h2>
+
+<!-- Most things in the real-world follow a . This is  We can model a dart throw as randomly selecting a coordinate in the [2D Cartesian plane](https://en.wikipedia.org/wiki/Cartesian_coordinate_system).  -->
+
+<h3 id="modeling-a-throw">Modeling A Throw</h3>
+
+<p>Suppose you are aiming at the point $(x_0, y_0)$ on the dart board. Because we live in the real-world, your throw will have some error and you will instead hit some other point on the dart board. Let $\mathcal{E}_x$ and $\mathcal{E}_y$ be the random variables corresponding to the error of your throw. Therefore, we can define the random variables $X$ and $Y$ as</p>
+
+\[\begin{bmatrix}
+X \\
+Y
+\end{bmatrix}
+:=
+\begin{bmatrix}
+x_0 \\
+y_0
+\end{bmatrix}
++
+\begin{bmatrix}
+\mathcal{E}_x \\
+\mathcal{E}_y
+\end{bmatrix}\]
+
+<p>representing the location your dart throw lands.</p>
+
+<h3 id="modeling-accuracy">Modeling Accuracy</h3>
+
+<p>Due to the <a href="https://en.wikipedia.org/wiki/Central_limit_theorem">central limit theorem</a>, the <a href="https://en.wikipedia.org/wiki/Normal_distribution">Normal / Gaussian Distribution</a> will be a good approximation for the error of the dart throw. In particular, this error will be modeled as a zero-mean <a href="https://en.wikipedia.org/wiki/Multivariate_normal_distribution#Bivariate_case">bivariate Gaussian</a>.</p>
+
+\[\begin{bmatrix}
+\mathcal{E}_x \\
+\mathcal{E}_y
+\end{bmatrix}
+\sim
+\mathcal{N}_2 (\boldsymbol{0}, \Sigma)\]
+
+<p>where $\Sigma$ is a $2 \times 2$ <a href="https://en.wikipedia.org/wiki/Covariance_matrix">covariance matrix</a></p>
+
+\[\Sigma 
+:= \begin{bmatrix}
+\sigma_x^2 &amp; \sigma_{xy}\\
+\sigma_{xy} &amp; \sigma_y^2
+\end{bmatrix}
+= \begin{bmatrix}
+\sigma_x^2 &amp; \rho_{xy} \sigma_{x} \sigma_{y} \\
+\rho_{xy} \sigma_{x} \sigma_{y} &amp; \sigma_y^2
+\end{bmatrix}\]
+
+<p>$\sigma_x^2$ is the variance of your dart in the $x$-direction, $\sigma_y^2$ is the variance of your dart in the $y$-direction, and $\sigma_{xy}$ is the covariance between your $x$ and $y$ directions. This can be refactored as $\sigma_{xy} = \rho_{xy} \sigma_{x} \sigma_{y}$ where $\rho_{xy} \in [-1, 1]$ is the correlation between the $x$ and $y$ directions.</p>
+
+<p>The covariance matrix encodes the <strong>accuracy</strong> of the dart thrower. Different values of $\sigma_x$, $\sigma_y$, and $\rho_{xy}$ produce different accuracy profiles. Here are a few examples.</p>
+
+<center>
+<div class="overflow-container">
+<div class="overflow-content">
+<embed src="/blog-assets/where-to-aim-in-darts/accuracy_profile_1.png" alt="Accuracy Plot 1" height="300px" />
+<embed src="/blog-assets/where-to-aim-in-darts/accuracy_profile_2.png" alt="Accuracy Plot 2" height="300px" />
+<embed src="/blog-assets/where-to-aim-in-darts/accuracy_profile_3.png" alt="Accuracy Plot 3" height="300px" />
+</div>
+</div>
+</center>
+
+<p><br /></p>
+
+<h2 id="computing-the-expected-score">Computing the Expected Score</h2>
+
+<p>Suppose we fix an aim-point $(x_0, y_0)$ and a covariance matrix $\Sigma$. What is the expected score of your dart throw?</p>
+
+<p>Assume we have a scoring function $S : \mathbb{R}^2 \rightarrow \mathbb{N}$ which maps a pair of <a href="https://en.wikipedia.org/wiki/Cartesian_coordinate_system">Cartesian coordinates</a> $(x, y)$ to their corresponding point value on a dart board. For example, $S(0, 0) = 50$ because that is a bullseye. I define this function precisely in the <a href="/blog/where-to-aim-in-darts-appendix/#dart-board-scoring-function">appendix</a>.</p>
+
+<p>Let $G : \mathbb{R}^2 \rightarrow \mathbb{R}_{\geq 0}$ be the zero-mean bivariate Gaussian probability density function given by</p>
+
+\[G(u, v) := 
+\frac{1}{2\pi\sigma_x\sigma_y\sqrt{1-\rho_{xy}^2}}
+\exp\left[
+-\frac{1}{2(1-\rho_{xy}^2)}
+\left(
+\frac{x^2}{\sigma_x^2}
+-2\rho_{xy}\frac{xy}{\sigma_x\sigma_y}
++\frac{y^2}{\sigma_y^2}
+\right)
+\right]\]
+
+<p>We wish to compute the <a href="https://en.wikipedia.org/wiki/Expected_value">expected value</a> of this function. Recall that $(X, Y) := (x_0 + \mathcal{E}_x, y_0 + \mathcal{E}_y)$ which ranges over all of $\mathbb{R}^2$. Using the definition of expected value we get</p>
+
+\[\mathbb{E}[S(X, Y)] := \int\!\!\int_{\mathbb{R}^2} S(x_0 + u, y_0 + v) G(u, v) \; du \; dv\]
+
+<p>Since $G$ is a zero-mean Gaussian, $G(u, v) = G(-u, -v)$, therefore</p>
+
+\[\mathbb{E}[S(X, Y)] = \int\!\!\int_{\mathbb{R}^2} S(x_0 - u, y_0 - v) G(u, v) \; du \; dv\]
+
+<p>And this is precisely a <a href="https://en.wikipedia.org/wiki/Convolution">convolution</a>. Therefore,</p>
+
+\[\mathbb{E}[S(X, Y)] = S \ast G\]
+
+<p>The fact that this is a convolution is not a coincidence. There is nothing special about the functions $S$ and $G$. This is one of the many useful applications of the convolution function.</p>
+
+<h3 id="the-fourier-transform-trick">The Fourier Transform Trick</h3>
+
+<p>We can use the <a href="https://en.wikipedia.org/wiki/Convolution_theorem">Convolution Theorem</a> which says <a href="https://en.wikipedia.org/wiki/Fourier_transform">Fourier Transform</a> turn convolution into multiplication. In particular,</p>
+
+\[\mathcal{F}(S \ast G) = \mathcal{F}(S) \cdot \mathcal{F}(G)\]
+
+<p>I prove this theorem in the <a href="/blog/where-to-aim-in-darts-appendix/#the-convolution-theorem">appendix</a>. Therefore,</p>
+
+\[\mathbb{E}[S(X, Y)] = \mathcal{F}^{-1} \left [ \mathcal{F}(S) \cdot \mathcal{F}(G) \right ]\]
+
+<p><br /></p>
+
+<h3 id="maximizing-the-expected-score">Maximizing the Expected Score</h3>
+
+<p>Given a covariance matrix $\Sigma$, what is the optimal aim-point $(x_0^{\ast}, y_0^{\ast})$ which maximizes the expected score? In particular, we need to compute</p>
+
+\[x_0^{\ast}, y_0^{\ast} = \underset{(x_0, y_0) \in \mathbb{R}^2}{\operatorname{argmax}} \ \mathbb{E}[S(x_0 + \mathcal{E}_x, y_0 + \mathcal{E}_y)]\]
+
+<p>Since the scoring function is heavily piecewise, I did not have the patience to compute this analytically. Instead I made a discrete mesh of points and optimized over that mesh. Below are examples with increasing resolution.</p>
+
+<center>
+<div class="overflow-container">
+<div class="overflow-content">
+<embed src="/blog-assets/where-to-aim-in-darts/mesh_20mm.png" alt="Mesh 20mm" height="300px" />
+<embed src="/blog-assets/where-to-aim-in-darts/mesh_10mm.png" alt="Mesh 2mm" height="300px" />
+<embed src="/blog-assets/where-to-aim-in-darts/mesh_1mm.png" alt="Mesh 1mm" height="300px" />
+</div>
+</div>
+</center>
+
+<p>Now the expected value calculation also becomes discrete.</p>
+
+\[\mathbb{E}[S(x_0 + \mathcal{E}_x, y_0 + \mathcal{E}_y)] = \sum_{m} \sum_n S[x_0 - m, y_0 - n] G[m, n]\]
+
+<p>Finally, I utilize <code class="language-plaintext highlighter-rouge">scipy.fft.rfft2</code> and <code class="language-plaintext highlighter-rouge">scipy.fft.rfft2</code> for efficiently computing the discrete Fourier transforms. See the implementation <a href="https://github.com/ekeilty17/Darts-Aim-Analysis">here</a>.</p>
+
+<p>The Fourier Transform trick greatly increases the efficiency of the computation. Firstly, the value of the scoring function across the entire mesh can be cached. Secondly, we can compute the expected value over the entire domain of $(x_0, y_0)$ simultaneously, rather than one at at time.</p>
+
+<p><br /></p>
+
+<h2 id="the-optimal-aim-point-for-an-isotropic-gaussian">The Optimal Aim-Point for an Isotropic Gaussian</h2>
+
+<p>Using the theory outlined above, <strong>I’ve create an application</strong> that can compute the optimal aim-point given an accuracy profile. The GitHub code is <a href="https://github.com/ekeilty17/Darts-Aim-Analysis">here</a>. Let’s use it to see what happens for different scales of <strong>isotropic Gaussian distributions</strong>, i.e. where $\sigma_x = \sigma_y$.</p>
+
+<center>
+<div class="overflow-container">
+<div style="overflow-content; display: grid; grid-template-columns: repeat(2, 300px); gap: 0; width: max-content;">
+    <embed src="/blog-assets/where-to-aim-in-darts/isotropic_accuracy_bad.png" alt="Isotropic Accuracy Bad" height="300px" />
+    <embed src="/blog-assets/where-to-aim-in-darts/isotropic_expected_score_bad.png" alt="Isotropic Expected Score Bad" height="300px" />
+
+    <embed src="/blog-assets/where-to-aim-in-darts/isotropic_accuracy_mid.png" alt="Isotropic Accuracy Mid" height="300px" />
+    <embed src="/blog-assets/where-to-aim-in-darts/isotropic_expected_score_mid.png" alt="Isotropic Expected Score Mid" height="300px" />
+
+    <embed src="/blog-assets/where-to-aim-in-darts/isotropic_accuracy_good.png" alt="Isotropic Accuracy Good" height="300px" />
+    <embed src="/blog-assets/where-to-aim-in-darts/isotropic_expected_score_good.png" alt="Isotropic Expected Score Good" height="300px" />
+</div>
+</div>
+</center>
+
+<p>The graphs above show different degrees of accuracy starting at the least accurate to the most accurate. The left graphs are the accuracy profile, and the right graphs are a heat map of the expected score at each aim-point. The optimal aim-point is drawn in red.</p>
+
+<p>Interestingly, when your accuracy is poor, you should aim in the lower-left of the dart board near the 19 segment. This is because the 19 is surrounded by larger segments on average compared to the 20 segment. Only once you are sufficiently accuracy should you aim at towards the 20 segment. This graph shows a plot of the optimal aim-point as your accuracy improves.</p>
+
+<center>
+<div class="overflow-container">
+<div class="overflow-content">
+<embed src="/blog-assets/where-to-aim-in-darts/isotropic_accuracy_sweep.png" alt="Isotropic Accuracy Sweep" height="300px" />
+</div>
+</div>
+</center>
+
+<p>When your accuracy is really bad, you should essentially aim at the center and hope you hit the dart board. As you get more accurate the optimal aim-point travels towards the triple 19. Eventually, once you are accurate enough to always hit the segment you are aiming at, the plot jumps to the triple 20.</p>
+
+<p><strong>Side Note</strong>: When the distribution is isotropic, the scaling of the distribution is simple as you can just scale $\sigma_x = \sigma_y$ equally. But for the general case, the standard method is to scale $\sigma_{\text{rms}} := \sqrt{\texttt{tr}(\Sigma)/2}$, and we range over $\Sigma / \sigma_{\text{rms}}$.</p>
+
+<p><br /></p>
+
+<h2 id="computing-my-optimal-aim-point">Computing My Optimal Aim-Point</h2>
+
+<p>I wanted to see where I should personally aim when playing darts. I recorded a sample of 50 dart throws. Then, I fitted a Gaussian to that data (math discussed in the <a href="/blog/where-to-aim-in-darts-appendix/#fitting-throw-data-to-a-bivariate-gaussian">appendix</a>, but it’s very standard) to determine my accuracy profile, i.e. $\Sigma$, and compute my optimal aim-point.</p>
+
+<center>
+<div class="overflow-container">
+<div class="overflow-content">
+<embed src="/blog-assets/where-to-aim-in-darts/my_accuracy_profile.png" alt="My Accuracy Profile" height="350px" />
+&nbsp;&nbsp;
+<embed src="/blog-assets/where-to-aim-in-darts/my_expected_score.png" alt="My Expected Score" height="350px" />
+</div>
+</div>
+</center>
+
+<p>As you can see, extremely mediocre accuracy. I am so bad, that apparently it is optimal for me to aim at the 7 segment, as it’s likely I will miss and accidentally hit the 16 or 19 segment.</p>
+
+<p><strong>Note</strong>: Even though I was aiming for the bullseye in every trial, I seem to have a slight bias towards the right. I am not accounting for this in my optimal aim calculation.</p>
+
+<p><br /></p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>I just find it hilarious that for a majority of people, aiming at the center of the dart board is not optimal. At the very top level, the pros will be aiming at the triple 20. At the intermediate level, you will either be aiming at the triple 19, or if you are as bad as me you will be aiming at the center of the 7. Only if you struggle to even hit the dart board should you aim at the bullseye. I love you darts, never change.</p>
+
+        </div>
+
+        <div class="pagination" style="margin-top:auto;">
+            <a class="pagination-item parent-link" href="/blog/">
+                Blog Archive
+            </a>
+        </div>
+
+    </div>
+  </body>
+</html>

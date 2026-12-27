@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us">
+
+  <head>
+  <link href="http://gmpg.org/xfn/11" rel="profile">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+  <!-- Enable responsiveness on mobile devices-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+
+  <title>
+    
+      The Number of Starting Positions in Random Chess Variants &middot; Eric Keilty
+    
+  </title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href=/public/css/poole.css>
+  <link rel="stylesheet" href=/public/css/syntax.css>
+  <link rel="stylesheet" href=/public/css/hyde.css>
+  <link rel="stylesheet" href=/public/css/custom.css>
+  <link rel="stylesheet" href="http://fonts.googleapis.com/css?family=PT+Sans:400,400italic,700|Abril+Fatface">
+  <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.1/css/font-awesome.min.css">
+
+  <!-- Icon -->
+  <link rel="apple-touch-icon" sizes="180x180" href=/public/favicon/terminal/apple-touch-icon.png>
+  <link rel="icon" type="image/png" sizes="32x32" href=/public/favicon/terminal/favicon-32x32.png>
+  <link rel="icon" type="image/png" sizes="16x16" href=/public/favicon/terminal/favicon-16x16.png>
+  <link rel="manifest" href=/public/favicon/terminal/site.webmanifest>
+  <link rel="mask-icon" href=/public/favicon/terminal/safari-pinned-tab.svg color="#5bbad5">
+  <link rel="short icon" href=/public/favicon/terminal/favicon.ico>
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="msapplication-config" content=/public/favicon/browserconfig.xml>
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- RSS 
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml">-->
+</head>
+  <!-- Enable embedded MathJax (effectively LaTeX) support 
+    https://docs.mathjax.org/en/v2.7-latest/tex.html -->
+<script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+        jax: ["input/TeX", "input/MathML", "output/SVG", "output/CommonHTML"],
+        extensions: ["tex2jax.js", "mml2jax.js", "MathMenu.js", "MathZoom.js", "CHTML-preview.js"],
+        TeX: {
+            extensions: ["AMSmath.js", "AMSsymbols.js", "noErrors.js", "noUndefined.js", "cancel.js"],
+            Macros: {
+                b: ["{\\boldsymbol #1}",1],
+                u: ["{\\hat{\\boldsymbol #1}}",1],
+                m: ["[ \\, #1 \\, ]",1],
+                arccsc: ["\\operatorname\{arccsc\}"],
+                arcsec: ["\\operatorname\{arcsec\}"],
+                arccot: ["\\operatorname\{arccot\}"],
+                csch: ["\\operatorname\{csch\}"],
+                sech: ["\\operatorname\{sech\}"],
+                arcsinh: ["\\operatorname\{arcsinh\}"],
+                arccosh: ["\\operatorname\{arccosh\}"],
+                arctanh: ["\\operatorname\{arctanh\}"],
+                arccsch: ["\\operatorname\{arccsch\}"],
+                arcsech: ["\\operatorname\{arcsech\}"],
+                arccoth: ["\\operatorname\{arccoth\}"],
+                seq: ["{\\left \\langle #1 \\right \\rangle}",1],
+                iseq: ["{\\left \\langle #1 \\right \\rangle_{#2 = 0}^{\\infty}}",2],
+                abs: ["{\\left \\lvert #1 \\right \\rvert}",1],
+                hal: ["\\texttt{hal}"],
+                gal: ["\\texttt{gal}"],
+                sh: ["sh"],
+                st: ["st"]
+            },
+        },
+        tex2jax: {
+            inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+            displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
+            processEscapes: true,
+            processEnvironments: true
+        },
+        "HTML-CSS": { availableFonts: ["TeX"] }
+    });
+</script>
+
+<script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+<!--
+    TeX-AMS_HTML
+    TeX-AMS-MML_HTMLorMML
+    TeX-MML-AM_HTMLorMML
+-->
+
+  <body>
+    
+    <div class="sidebar">
+    <div class="container">
+      <!--
+      <img src="/assets/mandlebrot-set.jpg" class="responsive"  height="220">
+      -->
+      
+      <div class="sidebar-about">
+        <h1>Eric Keilty</h1>
+        <p class="lead">AI/ML Engineer | Aspiring Amateur Mathematician</p>
+      </div>
+    </div>
+    
+    <div class="container sidebar-sticky">
+      <ul class="sidebar-nav">
+
+        <li class="sidebar-nav-item">
+            <a href="/">Home</a>
+        </li>
+        
+        
+          <li class="sidebar-nav-item">
+            <a href="/about">About</a>
+          </li>
+        
+          <li class="sidebar-nav-item">
+            <a href="/blog">Blog</a>
+          </li>
+        
+        <li>
+          <a href="/files/Eric Keilty - Resume.pdf" target="_blank">R&eacute;sum&eacute;</a>
+        </li>
+
+        <!-- <li class="sidebar-nav-item"><a href="">Curriculum Vitae</a></li> -->
+        <!-- <li class="sidebar-nav-item">Currently v1.0.0</li> -->
+      </ul>
+      
+      <div id="social">
+        <div id="social">
+    
+  <a title="Me on Github" href="https://github.com/ekeilty17">
+    <i class="fa fa-github-square fa-2x"></i>
+    <i>&ensp;</i>
+  </a>
+
+  <a title="Me on LinkedIn" href="https://www.linkedin.com/in/ekeilty/">
+    <i class="fa fa-linkedin fa-2x"></i>
+    <i>&ensp;</i>
+  </a>
+  
+  <a title="Email me" href="mailto:epkeilty@gmail.com">
+    <i class="fa fa-envelope fa-2x"></i>
+  </a>
+  
+</div>
+      </div>
+      <p>&copy; 2026 Eric Keilty </p>
+
+    </div>
+  </div>
+
+    <div class="content container post-layout">
+
+        <div class="post">
+            <h1 class="post-title">The Number of Starting Positions in Random Chess Variants</h1>
+            <!-- <span class="post-date">13 Oct 2026</span> -->
+            <time datetime="2026-10-13T00:00:00-04:00" class="post-date">13 Oct 2026</time>
+            <h2 id="introduction">Introduction</h2>
+
+<p>Random chess is a variant of chess in which the starting positions of the pieces are randomized. Its goal is to eliminate memorization of traditional opening sequences and force players to find ideas and solutions at the board. This encourage creativity, strategic thinking, and a greater chance for a novel position.</p>
+
+<p>The history of random chess is pretty interesting; refer to this <a href="https://en.wikipedia.org/wiki/Chess960#History">Wikipedia article</a> for a good summary. Random chess has seen a resurgence in recent decades. Former World Chess Champion <a href="https://en.wikipedia.org/wiki/Bobby_Fischer">Bobby Fischer</a> worked with former Women’s World Chess Champion <a href="https://en.wikipedia.org/wiki/Susan_Polgar">Susan Polgar</a> to refine the rules of random chess, which later became known as <a href="https://en.wikipedia.org/wiki/Chess960">Chess960</a>. In recent years the world number 1 <a href="https://en.wikipedia.org/wiki/Magnus_Carlsen">Magnus Carlsen</a> created a new chess league dedicated to Chess960 called the <a href="https://en.wikipedia.org/wiki/Freestyle_Chess_Grand_Slam_Tour">Freestyle Chess Grand Slam Tour</a>.</p>
+
+<p>There are only so many variations of random chess that one can come up with while maintaining the integrity of the base game of chess. In this post, I will calculate how many unique starting positions each variant of random chess has. It is interesting to see how much each additional rule reduces the number of unique starting positions.</p>
+
+<p><br /></p>
+
+<h2 id="completely-random">Completely Random</h2>
+
+<p>Suppose we placed White’s and Black’s pieces/pawns completely at random on the chess board. How many unique positions are there? If we treated each piece/pawn as unique, then there are 32 pieces/pawns to place into 64 squares. The first has 64 options, the second as 63 options, the third has 62 options, etc. Using the <a href="https://en.wikipedia.org/wiki/Permutation#k-permutations_of_n">permutation formula</a> this would be</p>
+
+\[{}_{64}P_{32} = \frac{64!}{(64 - 32)!} \approx 4.82 \times 10^{53}\]
+
+<p>However, not every piece/pawn is unique. For example, permuting any of the 8 white pawns will result in the same position. Therefore, we need to divide this total by $8!$ to account for the duplicate positions due to pawn permutations. The same goes for all duplicate white pieces and for Black’s pawns/pieces.</p>
+
+<p>This is called the <a href="https://www.geeksforgeeks.org/maths/permutations-and-combinations-of-a-multiset/">permutation of a multiset</a>. Suppose we have a multiset with $k$ types of objects. Let $n_i$ be the number of objects of type $i$ in the multiset. Let $n$ be the total number of objects in the multiset. Then the number of <strong>unique permutations</strong> of the multiset is given by the following</p>
+
+\[\binom{n}{n_1, n_2, \ldots, n_k} := \frac{n!}{n_1! \cdot n_2! \cdot \ldots \cdot n_k!}\]
+
+<p>Our multi-set includes</p>
+<ul>
+  <li>32 blank squares</li>
+  <li>8 white pawns / 8 black pawns</li>
+  <li>2 white knights / 2 black knights</li>
+  <li>2 white bishops / 2 black bishops</li>
+  <li>2 white rooks / 2 black rooks</li>
+  <li>1 white queen / 1 black queen</li>
+  <li>1 white king / 1 black king</li>
+</ul>
+
+<p>Thus, the number of unique permutations of this multiset is</p>
+
+\[\binom{64}{32, 8, 2, 2, 2, 2, 1, 1, 8, 2, 2, 2, 2, 1, 1}
+=
+\frac{64!}{32! \cdot (8! \cdot 2! \cdot 2! \cdot 2! \cdot 1! \cdot 1!)^2} 
+\approx
+4.63 \times 10^{42}\]
+
+<!-- 2^{12} \cdot 3^{12} \cdot 5^5 \cdot 7^4 \cdot 11^3 \cdot 13^2 \cdot 17^2 \cdot 19^2 \cdot 23^1 \cdot 29^1 \cdot 31^1 \cdot 37^1 \cdot 41^1 \cdot 43^1 \cdot 47^1 \cdot 53^1 \cdot 59^1 \cdot 61^1 -->
+
+<p><br /></p>
+
+<h2 id="double-shuffle-chess">Double Shuffle Chess</h2>
+
+<p>Placing the pawns/pieces completely at random can result in absurd starting positions. For example, this would include a starting position where both kings are already in checkmate, or pawns starting on the back-rank. To maintain some type of order in the opening of the game, every reasonable random chess variant will impose the following rules</p>
+<ul>
+  <li>White’s and Black’s minor and major pieces must be placed on the first and last rank, respectively.</li>
+  <li>White’s and Black’s pawns must be placed on the row 2 and row 7, respectively.</li>
+</ul>
+
+<p>In <a href="https://en.chessbase.com/post/double-shuffle-chess-a-fun-variant-against-fritz-online">double shuffle chess</a>, White’s and Black’s pieces (not pawns) are shuffles randomly and independently on their starting row. Therefore, the combinations multiply and the total number of unique starting positions will be</p>
+
+\[\text{(Unique Permutations of White's Pieces)} \times \text{(Unique Permutations of Black's Pieces)}\]
+
+<p>Focusing just on White’s pieces for a moment, this is another application of the <a href="https://www.geeksforgeeks.org/maths/permutations-and-combinations-of-a-multiset/">permutation of a multiset</a>. Our multiset is</p>
+<ul>
+  <li>2 knights</li>
+  <li>2 bishops</li>
+  <li>2 rooks</li>
+  <li>1 queen</li>
+  <li>1 king</li>
+</ul>
+
+<p>Therefore, the number of starting positions for White is $\binom{8}{2, 2, 2, 1, 1}$. The number of starting position for Black’s pieces will be exactly the same. Thus, the total number of starting positions is</p>
+
+\[\binom{8}{2, 2, 2, 1, 1}^2 = 2^8 \cdot 3^4 \cdot 5^2 \cdot 7^2 = 25{,}401{,}600\]
+
+<p><br /></p>
+
+<h2 id="transcendental-chess">Transcendental Chess</h2>
+
+<p>This variant adds an additional rule to double shuffle chess. It requires that the two White bishops must be on opposite colors. Likewise for Black’s two bishops. There are <a href="https://en.wikipedia.org/wiki/Transcendental_chess">other rules related to gameplay</a>, but we are focusing on the number of starting positions.</p>
+
+<p>We will compute this constructively.</p>
+<ol>
+  <li>Select one of the four light squares for the light-squared bishop</li>
+  <li>Select one of the four dark squares for the dark-squared bishop</li>
+  <li>Compute the sequence of the remaining pieces to be placed in the remaining 6 squares</li>
+</ol>
+
+<p>Steps 1 and 2 <em>can</em> be interpreted as a permutation of a multiset, but it’s more typically computed using the <a href="https://en.wikipedia.org/wiki/Combination">combinations formula</a>. Suppose there are $n$ objects and I want to choose $k$ of them such that order does not matter. Then the number of $k$-combinations of those $n$ objects is given by</p>
+
+\[\binom{n}{k} := \frac{n!}{k! \cdot (n-k)!}\]
+
+<p>Thus, step 1 and 2 are both $\binom{4}{1}$. Step 3 is again a permutation of a multi-set with 2 knights, 2 rooks, 1 queen, and 1 king. Since all steps are independent of each other, their combinations multiply. Likewise, the calculation for the number of starting positions for Black is identical and independent of White. Thus, the total number of starting positions is given by</p>
+
+\[\left( \binom{4}{1} \cdot \binom{4}{1} \cdot \binom{6}{2, 2, 1, 1} \right )^2 = 2^{12} \cdot 3^4 \cdot 5^2 = 8{,}294{,}400\]
+
+<p><br /></p>
+
+<h2 id="chess5040-unrestricted-shuffle-chess">Chess5040 (Unrestricted Shuffle Chess)</h2>
+
+<p>Standard shuffle chess has the same setup rules as double shuffle chess, but White’s and Black’s pieces are mirrored. Therefore, it’s exactly the same calculation as before, but we don’t square it.</p>
+
+\[\binom{8}{2, 2, 2, 1, 1} = 2^4 \cdot 3^2 \cdot 5 \cdot 7 = 5{,}040\]
+
+<p><br /></p>
+
+<h2 id="chess2880-bishop-restricted-shuffle-chess">Chess2880 (Bishop-restricted Shuffle Chess)</h2>
+
+<p>Chess2880 has the same setup rules as transcendental chess, but White’s and Black’s pieces are mirrored. Therefore, it’s exactly the same calculation as before, but we don’t square it.</p>
+
+\[\binom{4}{1} \cdot \binom{4}{1} \cdot \binom{6}{2, 2, 1, 1} = 2^6 \cdot 3^2 \cdot 5 = 2{,}880\]
+
+<p><br /></p>
+
+<h2 id="chess960">Chess960</h2>
+
+<p>Finally, we arrive at Chess960, which seems to be the modern preference of all the random chess variants. The unique part of this rule-set is to enforce restrictions on the placement of the rooks and the king in order to always allow for castling. The rules are as follows (quoted from this <a href="https://www.chess.com/terms/chess960">chess.com article</a>).</p>
+
+<ul>
+  <li>White’s and Black’s minor and major pieces must be placed on the first and last rank, respectively.</li>
+  <li>White’s and Black’s pawns must be placed on the row 2 and row 7, respectively.</li>
+  <li>White’s and Black’s position must be mirrored. For instance, if the white queen is on a1, the black queen should be on a8.</li>
+  <li>The two bishops of each player must be placed on opposite-color squares.</li>
+  <li>The king must be positioned between the two rooks. This means that the king will never be on the a1 or h1 square for White and a8 or h8 for Black.</li>
+</ul>
+
+<p>We will compute this constructively.</p>
+
+<ol>
+  <li>Select one of the four light squares for the light-squared bishop</li>
+  <li>Select one of the four dark squares for the dark-squared bishop</li>
+  <li>With 6 squares remaining, select two squares for the knights</li>
+  <li>With 4 squares remaining, select a square for the queen</li>
+  <li>There are exactly 3 squares remaining, and this forces the position of the rooks and king as the king must be between the two rooks.</li>
+</ol>
+
+<p>Thus, the total number of starting positions is</p>
+
+\[\binom{4}{1} \cdot \binom{4}{1} \cdot \binom{6}{2} \cdot \binom{4}{1} \cdot 1
+= 2^6 \cdot 3 \cdot 5 = 960\]
+
+        </div>
+
+        <div class="pagination" style="margin-top:auto;">
+            <a class="pagination-item parent-link" href="/blog/">
+                Blog Archive
+            </a>
+        </div>
+
+    </div>
+  </body>
+</html>
